@@ -397,7 +397,7 @@ html[lang="en"] .mobile-drawer a {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 42%;
+  object-position: center 72%;
   transform: scale(1.03);
   filter: brightness(0.76) contrast(1.05);
 }
@@ -1025,6 +1025,64 @@ html[lang="en"] .btn-luxury {
   object-fit: cover;
 }
 
+.real-shots-block {
+  margin-top: clamp(48px, 6vw, 72px);
+  padding-top: 44px;
+  border-top: 1px solid var(--line-dark);
+}
+
+.real-shots-grid {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.real-shot-card {
+  background: var(--obsidian-elev);
+  border: 1px solid var(--line-dark);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.real-shot-media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #141210;
+}
+
+.real-shot-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.75s var(--ease);
+}
+
+.real-shot-card:hover .real-shot-media img {
+  transform: scale(1.04);
+}
+
+.real-shot-caption {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.real-shot-caption strong {
+  font-family: var(--serif-cn);
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ivory-pure);
+}
+
+.real-shot-caption span {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted-light);
+}
+
 .pairing-block {
   margin-top: clamp(48px, 6vw, 76px);
   padding-top: 44px;
@@ -1380,7 +1438,8 @@ html[lang="en"] .gallery-caption h3 {
   .aesthetics-grid,
   .accordions,
   .clean-label-bar,
-  .film-highlights {
+  .film-highlights,
+  .real-shots-grid {
     grid-template-columns: 1fr;
   }
   .origin-photo-sub {
