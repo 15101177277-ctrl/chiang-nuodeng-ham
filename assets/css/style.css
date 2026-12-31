@@ -520,6 +520,55 @@ html[lang="en"] .btn-luxury {
   color: rgba(246, 241, 231, 0.56);
 }
 
+/* ---------- 00 Brand Film ---------- */
+
+.film-frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--line-dark);
+  background: #0E0C0A;
+  box-shadow: 0 32px 64px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+}
+
+.film-video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  background: #0E0C0A;
+}
+
+.film-highlights {
+  margin-top: 26px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.film-highlight-item {
+  padding: 20px 22px;
+  background: var(--obsidian-elev);
+  border: 1px solid var(--line-dark);
+  border-left: 2px solid var(--gold);
+}
+
+.film-hl-code {
+  display: block;
+  font-family: var(--sans-en);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+  margin-bottom: 6px;
+}
+
+.film-highlight-item p {
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--muted-light);
+}
+
 /* ---------- Sections ---------- */
 
 .section {
@@ -950,6 +999,20 @@ html[lang="en"] .btn-luxury {
   line-height: 1.7;
 }
 
+.slice-spec-box {
+  margin-top: 18px;
+  padding: 16px 20px;
+  border-left: 2px solid var(--gold);
+  background: rgba(197, 163, 88, 0.08);
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: rgba(246, 241, 231, 0.86);
+}
+
+.slice-spec-box strong {
+  color: var(--gold-light);
+}
+
 .tasting-photo {
   aspect-ratio: 4 / 5;
   overflow: hidden;
@@ -971,7 +1034,7 @@ html[lang="en"] .btn-luxury {
 .pairing-grid {
   margin-top: 28px;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
 
@@ -1316,7 +1379,8 @@ html[lang="en"] .gallery-caption h3 {
   .tasting-split,
   .aesthetics-grid,
   .accordions,
-  .clean-label-bar {
+  .clean-label-bar,
+  .film-highlights {
     grid-template-columns: 1fr;
   }
   .origin-photo-sub {
